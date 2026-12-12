@@ -6,8 +6,8 @@ Homebrew tap for:
 
       brew install a-lafon/tap/jalon
 
-- [postgres-dba-mcp](https://github.com/a-lafon/postgres-dba-mcp), a Postgres MCP server with compact, bounded output.
+- [postgres-steward-mcp](https://github.com/a-lafon/postgres-steward-mcp), a PostgreSQL MCP server you can point at production.
 
-      brew install a-lafon/tap/postgres-dba-mcp
+      brew install a-lafon/tap/postgres-steward-mcp
 
 The casks are written by each project's releases: do not edit them by hand.
